@@ -7,7 +7,7 @@
     <title>Capt. Dr. Ch. Anwaar ul Haq Sher Dil | Wedding Invitation</title>
 
     <meta name="title" content="Capt. Dr. Ch. Anwaar ul Haq Sher Dil | Wedding Invitation">
-    <meta name="description" content="Mr. & Mrs. Ch. Tayyab Tair Ahmad cordially invite your gracious presence on the auspicious occasion of the Wedding Ceremony of their beloved son on Dec 23, 25 & 26, 2026.">
+    <meta name="description" content="Mr. & Mrs. Ch. Tayyab Tair Ahmad cordially invite your gracious presence on the auspicious occasion of the Wedding Ceremony of their beloved son on Dec 23,25 & 26 2026.">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://doc-ashraf.github.io/WeddingInvitation/">
@@ -127,7 +127,7 @@
 
                 <!-- Groom Name -->
                 <div class="fade-in flex flex-col items-center space-y-2 md:space-y-4" style="animation-delay: 0.4s;">
-                    <span class="uppercase tracking-[0.25em] text-xs md:text-sm text-[#c2a878] font-medium">Capt. Dr.</span>
+                    <span class="uppercase tracking-[0.25em] text-xs md:text-sm text-[#c2a878] font-large">Capt. Dr.</span>
                     <h1 class="font-serif text-3xl sm:text-4xl md:text-6xl text-[#1a1a1a] tracking-[0.08em] font-light leading-tight">
                         Ch. Anwaar ul Haq Sher Dil
                     </h1>
