@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -7,12 +7,12 @@
     <title>Capt. Dr. Ch. Anwaar ul Haq Sher Dil | Wedding Invitation</title>
 
     <meta name="title" content="Capt. Dr. Ch. Anwaar ul Haq Sher Dil | Wedding Invitation">
-    <meta name="description" content="Mr. & Mrs. Ch. Tayyab Tahir Ahmad cordially invite your gracious presence on the auspicious occasion of the Wedding Ceremony of their beloved son on Dec 23, 25 & 26, 2026.">
+    <meta name="description" content="Mr. & Mrs. Ch. Tayyab Tair Ahmad cordially invite your gracious presence on the auspicious occasion of the Wedding Ceremony of their beloved son on Dec 23, 25 & 26, 2026.">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://doc-ashraf.github.io/WeddingInvitation/">
     <meta property="og:title" content="Capt. Dr. Ch. Anwaar ul Haq Sher Dil | Wedding Ceremony">
-    <meta property="og:description" content="Mr. & Mrs. Ch. Tayyab Tahir Ahmad cordially invite your gracious presence on the auspicious occasion of the Wedding Ceremony of their beloved son on Dec 23, 25 & 26, 2026.">
+    <meta property="og:description" content="Mr. & Mrs. Ch. Tayyab Tair Ahmad cordially invite your gracious presence on the auspicious occasion of the Wedding Ceremony of their beloved son on Dec 23, 25 & 26, 2026.">
     <meta property="og:image" content="https://raw.githubusercontent.com/doc-ashraf/WeddingInvitation/refs/heads/main/main.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -21,7 +21,7 @@
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://doc-ashraf.github.io/WeddingInvitation/">
     <meta property="twitter:title" content="Capt. Dr. Ch. Anwaar ul Haq Sher Dil | Wedding Ceremony">
-    <meta property="twitter:description" content="Mr. & Mrs. Ch. Tayyab Tahir Ahmad cordially invite your gracious presence on the auspicious occasion of the Wedding Ceremony of their beloved son on Dec 23, 25 & 26, 2026.">
+    <meta property="twitter:description" content="Mr. & Mrs. Ch. Tayyab Tair Ahmad cordially invite your gracious presence on the auspicious occasion of the Wedding Ceremony of their beloved son on Dec 23, 25 & 26, 2026.">
     <meta property="twitter:image" content="https://raw.githubusercontent.com/doc-ashraf/WeddingInvitation/refs/heads/main/main.png">
 
     <link rel="icon" type="image/png" href="imgi_22_swans-framed-ByH4RE7t.png">
@@ -116,7 +116,7 @@
                 <div class="fade-in max-w-xl mx-auto" style="animation-delay: 0.2s;">
                     <p class="uppercase tracking-[0.15em] md:tracking-[0.25em] text-[9px] md:text-xs text-gray-400 mb-6 md:mb-8 font-medium leading-loose">
                         <span class="text-[18px] md:text-sm font-semibold" style="color:#6495ed">
-                            Mr. &amp; Mrs. Ch. Tayyab Tahir Ahmad
+                            Mr. &amp; Mrs. Ch. Tayyab Tair Ahmad
                         </span>
                         <br/>
                         <span class="text-[#c2a878]">
@@ -184,7 +184,7 @@
 
         <div class="relative z-20 max-w-4xl mx-auto drop-shadow-md">
             <p class="text-white/80 uppercase tracking-[0.4em] mb-4 text-xs md:text-sm font-light">
-                Mr. &amp; Mrs. Ch. Tayyab Tahir Ahmad Cordially Invite Your Gracious Presence on the Wedding Ceremony of
+                Mr. &amp; Mrs. Ch. Tayyab Tair Ahmad Cordially Invite Your Gracious Presence on the Wedding Ceremony of
             </p>
             
             <!-- Wedding Card Typography Block -->
@@ -300,10 +300,10 @@
                     <div class="flex-grow">
                         <p class="font-bold text-lg mb-2">Residence</p>
                         <p class="text-gray-500 text-sm leading-relaxed mb-8">
-                            232-Rose, Block G, Magnolia Park, Gujranwala
+                            Haroon Farmhouse, A Block , G magnolia park Gujranwala
                         </p>
                     </div>
-                    <a href="https://maps.app.goo.gl/Yo5nxUftHFat5NZcA" 
+                    <a href="https://maps.app.goo.gl/TGYsK5pKtkv9iLrV6?g_st=aw" 
                        target="_blank" 
                        rel="noopener noreferrer"
                        class="inline-block border border-dark px-6 py-3 text-xs uppercase tracking-widest hover:bg-dark hover:text-white transition-colors duration-300 mt-auto">
